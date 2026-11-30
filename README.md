@@ -13,10 +13,9 @@ different make.fun pool post to maximize engagement and reach.
 
 ## Badges
 
-[![make.fun competition](https://make.fun/badge/boost-x-daily-20261129-2300.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300)
-[![make.fun entry](https://make.fun/badge/boost-x-daily-20261129-2300/GeMseN-Test/boost-x-daily-20261129.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300)
-[![make.fun rank](https://make.fun/badge/boost-x-daily-20261129-2300/GeMseN-Test/boost-x-daily-20261129/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300)
-[![make.fun reward](https://make.fun/badge/boost-x-daily-20261129-2300/GeMseN-Test/boost-x-daily-20261129/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300)
+[![make.fun · boost-x-daily-20261129-2300](https://make.fun/badge/boost-x-daily-20261129-2300.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-2300/GeMseN-Test/boost-x-daily-20261129-v2/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-2300/GeMseN-Test/boost-x-daily-20261129-v2/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
 
 ## Published Posts
 
